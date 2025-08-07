@@ -13,7 +13,7 @@ Uma ferramenta de desktop feita em Python para converter imagens em massa de for
 
 ## 🚀 Como Usar (Versão Executável para Windows)
 
-1.  Vá para a **[Página de Releases](LINK_DA_SUA_RELEASE_AQUI)** deste repositório.
+1.  Vá para a **[Página de Releases](https://github.com/allymonteiro/ConversorDeImagens/releases)** deste repositório.
 2.  Baixe o arquivo `conversor.exe` da versão mais recente.
 3.  Dê dois cliques para executar e siga as instruções no terminal!
 
